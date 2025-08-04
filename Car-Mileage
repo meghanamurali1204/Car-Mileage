@@ -1,0 +1,16 @@
+# Car data: name, mileage (mpg), distance to travel (miles)
+cars = [
+    {"type": "Sedan", "mpg": 30, "distance": 100},
+    {"type": "SUV", "mpg": 20, "distance": 100},
+    {"type": "Truck", "mpg": 15, "distance": 100},
+    {"type": "Hybrid", "mpg": 50, "distance": 100},
+]
+
+# User input: price of gas per gallon
+gas_price = float(input("Enter the price of gas per gallon (e.g., 3.50): "))
+
+print("\nEstimated Gas Cost for 100 Miles:\n")
+for car in cars:
+    gallons_used = car["distance"] / car["mpg"]
+    cost = gallons_used * gas_price
+    print(f"{car['type']}: ${cost:.2f} for {car['distance']} miles at {car['mpg']} mpg")
